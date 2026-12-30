@@ -43,7 +43,7 @@ Painel · Vendas · Compras (com leitura de faturas por IA) · Aprendizado · Re
 - [x] Esqueleto: login, menu, tema verde
 - [ ] Especificação das fórmulas (a partir das páginas copiadas)
 - [x] Tabelas `fin_*` + importação do backup (18/11/2026: 139 vendas, 252 compras;
-      faturamento 129 403,43 €, compras 115 835,45 € — igual ao sistema atual). Guarda de
+      totais de faturamento e compras conferidos — igual ao sistema atual). Guarda de
       perfis e RLS ativas nas 8 tabelas.
 - [x] Compras (lançar, corrigir, filtros, IVA sugerido)
 - [x] Aprendizado (18/11/2026) — conversa com a IA, só master. Edge Function
@@ -77,8 +77,8 @@ Painel · Vendas · Compras (com leitura de faturas por IA) · Aprendizado · Re
       — vendas dia a dia (todas as colunas), totais de compras, Painel (KPIs, meta, 4 gráficos),
       relatório de vendas, fluxo, DRE (valores e %), IVA 2026 — sem diferenças.
       Dados suspeitos (iguais nos dois sistemas): 3 compras com data em ago/2025 e pagamento em
-      2026 (Continente Matosinhos 27,98; Auchan Gaia 2,97; Normal Gaia 2,90) — ano trocado.
-      CORRIGIDO na app nova em 18/11/2026 (ids 1–3 → ago/2026; compras ago/2026 = 35 965,38).
+      2026 — ano trocado.
+      CORRIGIDO na app nova em 18/11/2026 (ids 1–3 → ago/2026).
       No sistema do Render continuam em 2025 até o Daniel as corrigir lá.
 - [ ] Validação de novembro completo nas duas apps (fim do mês)
 - [ ] Integração na app de estoque
